@@ -276,6 +276,7 @@
 			<Document>НачислениеЗарплаты</Document>
 			<Document>Амортизация</Document>
 			<Document>Отпуск</Document>
+			<Document>ТестовыйДокумент</Document>
 			<Enum>УчетнаяПолитика</Enum>
 			<Enum>ВидыНоменклатуры</Enum>
 			<DataProcessor>КонсольЗапросов</DataProcessor>
